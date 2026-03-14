@@ -1,0 +1,15 @@
+# Workflow Status
+# BMad Method - Quick Flow track
+
+generated: "2026-02-20"
+project: "Det regner med krokodiller"
+project_type: "game"
+selected_track: "quick-flow"
+field_type: "greenfield"
+workflow_path: "quick-flow-solo-dev"
+workflow_status:
+  - id: quick-flow
+    name: Quick Flow Development
+    agent: quick-flow-solo-dev
+    status: next
+    notes: "Start ny chat med quick-flow-solo-dev agenten"
